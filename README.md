@@ -16,13 +16,22 @@ Desarrollar un juego del ahorcado con interfaz gráfica en Python, aplicando est
 
 Descripción de funcionalidades
 Pantalla de inicio: el jugador ingresa su nombre, que se valida para que no quede vacío.
+
+
 Palabra secreta aleatoria: el programa elige al azar una palabra de una lista de animales.
+
 Teclado en pantalla y teclado físico: el jugador puede elegir letras con el mouse o escribiéndolas.
+
 Seis intentos: cada letra incorrecta resta un intento y dibuja una parte del ahorcado.
+
 Validación de jugadas: una letra ya usada no vuelve a restar intentos.
+
 Retroalimentación visual: las letras correctas se marcan en verde y las incorrectas en rojo, junto con el contador de intentos y la lista de letras falladas.
+
 Victoria y derrota: al terminar se muestra el resultado y, si pierde, se revela la palabra secreta.
+
 Marcador y nueva partida: se llevan las victorias y derrotas de la sesión y se puede jugar de nuevo sin cerrar el programa.
+
 Tecnologías
 Python 3
 tkinter (incluido con Python)
