@@ -24,7 +24,7 @@ Aplicar lo aprendido en la materia construyendo un programa completo: usar condi
 
 ## Cómo ejecutarlo
 
-Se necesita Python 3. tkinter ya viene incluido, así que basta con ejecutar:
+Se necesita Python 3 y la bibloteca Tkinter, incluida habitualmente en las instalaciones estandar de Python.
 
 ```
 python main.py
