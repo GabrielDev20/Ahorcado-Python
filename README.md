@@ -43,3 +43,7 @@ python main.py
 - `main.py`: código del juego.
 - `Diagrama_Flujo_Ahorcado.rap`: diagrama de flujo hecho en RAPTOR.
 - Diagramas de casos de uso y de arquitectura del sistema.
+
+## Video Demostrativo
+https://drive.google.com/file/d/1d7YidNxjzwW0bjc-4x1bbnzpFB19O7IH/view?usp=sharing (Aquie el enlacedebido a que el archivo era pesado)
+
